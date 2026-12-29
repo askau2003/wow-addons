@@ -2,6 +2,3 @@
 	path = ArcTrack
 	url = https://github.com/askau2003/ArcTrack.git
 	branch = fix/find-treasure-active-tracking
-[submodule "RXPFront"]
-	path = RXPFront
-	url = https://github.com/askau2003/RXPFront.git

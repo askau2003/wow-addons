@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: RXP Front
+## Notes: Keeps the RestedXP guide window above other windows.
+## Version: 1.0
+## Dependencies: RXPGuides
+
+RXPFront.lua
