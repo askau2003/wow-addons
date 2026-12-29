@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Naowh No Market Panel
+## Notes: Hides the Naowh Forever Market panel at the auction house and keeps its tooltips.
+## Author: askau2003
+## Version: 1.0.0
+## Dependencies: NaowhForever_Market
+
+NoPanel.lua
